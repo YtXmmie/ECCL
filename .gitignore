@@ -1,2 +1,51 @@
-/wandb/
-/output_cor/
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Checkpoints
+checkpoints/
+*.pt
+*.pth
+
+# Data
+data/*.h5
+data/*.hdf5
+
+# Outputs
+outputs/
+output_cor/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Archives
+*.zip
+*.tar.gz
+*.7z
+
+# MLflow
+mlruns/
+
+# W&B
+wandb/
+
+# Test code
+test_code/
+shell/
+
+# Generated explain files
+explain/
